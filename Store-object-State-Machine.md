@@ -1,0 +1,1 @@
+[[images/state machine.jpg]]
